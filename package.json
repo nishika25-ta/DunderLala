@@ -1,0 +1,14 @@
+{
+  "name": "the-dunderlala",
+  "version": "1.0.0",
+  "description": "Pixel-art office dashboard for a Claude Code agent team, driven by the Claude Code CLI.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,10 @@
+# Your sessions, chat logs, memory and keys
+data/
+
+# Local tool settings
+.claude/
+
+# Optional wall photo: copyrighted, so it stays on your machine
+public/office-cast.jpg
+
+node_modules/
